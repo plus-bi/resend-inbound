@@ -30,6 +30,10 @@ curl -H "Authorization: Bearer $RESEND_MONITOR_API_TOKEN" http://127.0.0.1:8089/
 curl -X POST -H "Authorization: Bearer $RESEND_MONITOR_API_TOKEN" http://127.0.0.1:8089/api/emails/EMAIL_ID/import
 ```
 
+Open `https://mailmerge.plus.bi/inbox` to use the small browser inbox. Enter
+`RESEND_MONITOR_API_TOKEN` there; it is kept in that browser tab's session
+storage only and is never included in the URL. Email HTML is not rendered.
+
 Only `email.received` triggers a Receiving API fetch. Other signed Resend
 events are retained as webhook audit rows but do not create email records.
 Resend retries non-2xx responses, so a temporary Receiving API failure is not

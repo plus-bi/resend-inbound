@@ -18,6 +18,7 @@ from typing import Any, Iterator
 
 import httpx
 from fastapi import FastAPI, Header, HTTPException, Request
+from fastapi.responses import HTMLResponse
 
 DATA_DIR = Path(os.getenv("RESEND_INBOUND_DATA_DIR", "/data"))
 DB_PATH = DATA_DIR / "inbound.sqlite3"
@@ -129,6 +130,32 @@ def require_monitor_token(authorization: str | None) -> None:
 
 
 app = FastAPI(title="Resend Inbound Monitor", docs_url=None, redoc_url=None)
+
+
+def inbox_page() -> str:
+    """A deliberately small UI; email content is always inserted as text."""
+    return """<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resend Inbox Monitor</title><style>
+:root{color-scheme:dark;--bg:#111522;--panel:#181e2c;--line:#2b3346;--text:#f1f5f9;--muted:#9aa6b8;--accent:#00d6ad}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 Inter,system-ui,sans-serif}.bar{display:flex;gap:10px;align-items:center;padding:14px 18px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#111522}h1{font-size:17px;margin:0 auto 0 0}input,button{font:inherit;border-radius:7px;padding:8px 10px}input{width:min(360px,45vw);color:var(--text);background:var(--panel);border:1px solid var(--line)}button{border:0;background:var(--accent);color:#082019;font-weight:700;cursor:pointer}.layout{display:grid;grid-template-columns:minmax(280px,38%) 1fr;min-height:calc(100vh - 60px)}.list{border-right:1px solid var(--line);overflow:auto}.item{width:100%;background:none;color:var(--text);border:0;border-bottom:1px solid var(--line);border-radius:0;padding:13px 16px;text-align:left;font-weight:400}.item:hover,.item.active{background:#20283a}.from,.date{color:var(--muted);font-size:12px}.subject{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.message{padding:24px;overflow:auto}.message h2{margin-top:0}.meta{color:var(--muted);margin-bottom:20px}.body{white-space:pre-wrap;word-break:break-word;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;min-height:12em}.empty{padding:24px;color:var(--muted)}@media(max-width:700px){.bar{flex-wrap:wrap}.bar input{width:100%}.layout{grid-template-columns:1fr}.list{border-right:0;border-bottom:1px solid var(--line);max-height:42vh}.message{min-height:48vh}}
+</style></head><body><header class="bar"><h1>Resend Inbox Monitor</h1><input id="token" type="password" autocomplete="off" placeholder="Monitor access token" aria-label="Monitor access token"><button id="load">Load inbox</button><button id="clear" hidden>Forget token</button></header><main class="layout"><section id="list" class="list"><p class="empty">Enter the monitor token to load stored mail.</p></section><article id="message" class="message"><p class="empty">Select an email to view it.</p></article></main><script>
+const token=document.querySelector('#token'),list=document.querySelector('#list'),message=document.querySelector('#message'),load=document.querySelector('#load'),clear=document.querySelector('#clear');
+const api=path=>fetch('/inbox/api/'+path,{headers:{Authorization:'Bearer '+token.value}});
+const date=value=>value?new Date(value*1000).toLocaleString():'Unknown date';
+function text(el,value){el.textContent=value??'';return el} function showError(value){list.replaceChildren(text(document.createElement('p'),value));list.firstChild.className='empty'}
+async function openEmail(id,button){document.querySelectorAll('.item').forEach(x=>x.classList.remove('active'));button.classList.add('active');message.replaceChildren(text(document.createElement('p'),'Loading…'));message.firstChild.className='empty';const response=await api('emails/'+encodeURIComponent(id));if(!response.ok){message.replaceChildren(text(document.createElement('p'),'Could not load this email.'));return}const email=await response.json(),title=text(document.createElement('h2'),email.subject||'(no subject)'),meta=text(document.createElement('div'),`${email.sender||'Unknown sender'} · ${date(email.received_at)}\nTo: ${JSON.parse(email.recipients_json||'[]').join(', ')}`),body=text(document.createElement('div'),email.text_body||'No plain-text body was supplied.');meta.className='meta';body.className='body';message.replaceChildren(title,meta,body)}
+async function loadInbox(){const value=token.value.trim();if(!value){showError('Enter the monitor token first.');return}const response=await api('emails');if(response.status===401){showError('The monitor token was rejected.');return}if(!response.ok){showError('Inbox could not be loaded.');return}sessionStorage.setItem('resend-monitor-token',value);clear.hidden=false;const data=await response.json();list.replaceChildren();if(!data.emails.length){showError('No stored emails yet.');return}data.emails.forEach(email=>{const button=document.createElement('button'),from=text(document.createElement('div'),email.sender||'Unknown sender'),subject=text(document.createElement('div'),email.subject||'(no subject)'),when=text(document.createElement('div'),date(email.received_at));button.className='item';from.className='from';subject.className='subject';when.className='date';button.append(from,subject,when);button.onclick=()=>openEmail(email.email_id,button);list.append(button)})}
+token.value=sessionStorage.getItem('resend-monitor-token')||'';clear.hidden=!token.value;load.onclick=loadInbox;clear.onclick=()=>{sessionStorage.removeItem('resend-monitor-token');token.value='';clear.hidden=true;list.replaceChildren(text(document.createElement('p'),'Token forgotten.'));list.firstChild.className='empty';message.replaceChildren(text(document.createElement('p'),'Select an email to view it.'));message.firstChild.className='empty'};if(token.value)loadInbox();
+</script></body></html>"""
+
+
+@app.get("/", include_in_schema=False)
+def inbox() -> HTMLResponse:
+    return HTMLResponse(inbox_page(), headers={
+        "Cache-Control": "no-store",
+        "Content-Security-Policy": "default-src 'self'; connect-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; frame-ancestors 'none'",
+        "X-Content-Type-Options": "nosniff",
+    })
 
 
 @app.get("/healthz")
