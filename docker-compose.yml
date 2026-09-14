@@ -1,0 +1,12 @@
+services:
+  resend-inbound:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - resend-inbound-data:/data
+    ports:
+      - "127.0.0.1:8089:8080"
+
+volumes:
+  resend-inbound-data:
