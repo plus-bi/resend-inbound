@@ -1,0 +1,689 @@
+{
+  "generated_from": [
+    "automatic-replies.md",
+    "automatic_replies.md"
+  ],
+  "enriched_from": {
+    "repository": "/home/haris/git/resend-inbound",
+    "database": "/data/inbound.sqlite3",
+    "scope": "Matching sender records for the 13 summary-only replies; unrelated inbox records were not exported."
+  },
+  "record_count": 34,
+  "records": [
+    {
+      "email": "aaslaug.stadheim.ese@accountor.no",
+      "primary_category": "suppress",
+      "classifications": {
+        "alternate contact": {
+          "alternate_email": "aaslaug.stadheim.ese@econ.no"
+        },
+        "suppress": {
+          "reason": "Email address changed; use the new Econ address."
+        }
+      },
+      "metadata": {
+        "sender_name": "Åslaug Stadheim Ese",
+        "received_at_utc": "2026-09-15T20:34:00Z",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "anne.gunnerud.nilsen@sb1regnskap.no",
+      "primary_category": "suppress",
+      "classifications": {
+        "not in office": {
+          "return_date": null
+        },
+        "suppress": {
+          "reason": "Reduced working hours with delayed responses and no return date; no follow-up can be timed."
+        }
+      },
+      "metadata": {
+        "sender_name": "Anne Gunnerud Nilsen",
+        "received_at_utc": "2026-09-16T21:25:31Z",
+        "status": "Reduced working hours; responses may be delayed.",
+        "source_files": [
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "arild@iregnskap.no",
+      "primary_category": "vacation",
+      "classifications": {
+        "vacation": {
+          "return_date": "2026-09-21"
+        }
+      },
+      "metadata": {
+        "received_at_utc": "2026-09-16T20:56:04Z",
+        "status": "Holiday.",
+        "date_basis": "Explicit back date; year inferred from received timestamp.",
+        "source_files": [
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "arne@devoldconsulting.no",
+      "primary_category": "not in office",
+      "classifications": {
+        "not in office": {
+          "return_date": "2026-09-21"
+        }
+      },
+      "metadata": {
+        "sender_name": "Arne Devold",
+        "received_at_utc": "2026-09-15T21:44:00Z",
+        "status": "Travelling abroad; email read less frequently.",
+        "urgent_contact": "Office phone 407 02 700 or company contact page.",
+        "date_basis": "Explicit back date; year inferred from received timestamp.",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "arne@sagaro.no",
+      "primary_category": "suppress",
+      "classifications": {
+        "suppress": {
+          "reason": "80% retired; messages are forwarded to the appropriate person when he is online."
+        }
+      },
+      "metadata": {
+        "sender_name": "Arne Olsen",
+        "received_at_utc": "2026-09-17T21:07:40Z",
+        "status": "Partially retired, not fully departed.",
+        "source_files": [
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "bernt@abokonomi.no",
+      "primary_category": "not in office",
+      "classifications": {
+        "not in office": {
+          "return_date": null
+        }
+      },
+      "metadata": {
+        "sender_name": "Bernt Ø. Hjelmervik",
+        "received_at_utc": "2026-09-15T20:29:00Z",
+        "status": "Travelling; reads email sporadically.",
+        "urgent_contact": "SMS the sender.",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "charlotte@skya.no",
+      "primary_category": "not in office",
+      "classifications": {
+        "not in office": {
+          "return_date": null
+        },
+        "alternate contact": {
+          "alternate_email": "post@skya.no"
+        }
+      },
+      "metadata": {
+        "sender_name": "Charlotte Thjømøe",
+        "received_at_utc": "2026-09-17T21:21:49Z",
+        "status": "Out on the receipt date; no explicit return date was provided.",
+        "urgent_contact": "SMS or call 995 84 939; switchboard 940 99 928.",
+        "additional_alternate_emails": [
+          "beate@skya.no",
+          "linda@skya.no",
+          "gunvor@skya.no",
+          "siv@skya.no",
+          "miriam@skya.no",
+          "trond@skya.no",
+          "kristin@skya.no",
+          "jonas@skya.no"
+        ],
+        "source_files": [
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "christian@b-s-regnskap.no",
+      "primary_category": "course",
+      "classifications": {
+        "course": {
+          "return_date": null
+        },
+        "alternate contact": {
+          "alternate_email": "post@b-s-regnskap.no"
+        }
+      },
+      "metadata": {
+        "sender_name": "Christian Borgen",
+        "received_at_utc": "2026-09-15T21:11:00Z",
+        "status": "Email read sporadically while attending a course.",
+        "alternate_contact_context": "For urgent matters; phone or SMS is also offered.",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "christofferholm.hansen@accountor.no",
+      "primary_category": "suppress",
+      "classifications": {
+        "alternate contact": {
+          "alternate_email": "christoffer.hansen@econ.no"
+        },
+        "suppress": {
+          "reason": "Email address changed; use the new Econ address."
+        }
+      },
+      "metadata": {
+        "sender_name": "Christoffer Holm Hansen",
+        "received_at_utc": "2026-09-15T20:36:00Z",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "else-beth@acere.no",
+      "primary_category": "sick",
+      "classifications": {
+        "sick": {
+          "return_date": null
+        }
+      },
+      "metadata": {
+        "sender_name": "Else-Beth Viddal",
+        "received_at_utc": "2026-09-15T20:38:00Z",
+        "status": "On sick leave; available after 12:00.",
+        "available_after_local_time": "12:00",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "geir.tokle@ever.as",
+      "primary_category": "vacation",
+      "classifications": {
+        "vacation": {
+          "return_date": "2026-09-29"
+        }
+      },
+      "metadata": {
+        "sender_name": "Geir Tokle",
+        "received_at_utc": "2026-09-15T22:15:00Z",
+        "status": "Holiday from 10 through 29 September 2026; partly without phone coverage but answers email.",
+        "urgent_contact": "Office phone 73 80 76 80.",
+        "date_basis": "The source gives the vacation end date, not a separate first day back.",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "kari@sootregnskap.no",
+      "primary_category": "vacation",
+      "classifications": {
+        "vacation": {
+          "return_date": "2026-09-28"
+        },
+        "alternate contact": {
+          "alternate_email": "eva@sootregnskap.no"
+        }
+      },
+      "metadata": {
+        "sender_name": "Kari Soot",
+        "received_at_utc": "2026-09-17T21:28:45Z",
+        "status": "Holiday from 16 through 25 September with very limited phone coverage.",
+        "alternate_contact_context": "Eva Stadven works Mondays and Thursdays and cannot approve Tripletex payments.",
+        "date_basis": "Explicit back date.",
+        "source_files": [
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "kate@tkregnskap.no",
+      "primary_category": "vacation",
+      "classifications": {
+        "vacation": {
+          "return_date": "2026-09-28"
+        }
+      },
+      "metadata": {
+        "sender_name": "Kate",
+        "received_at_utc": "2026-09-17T21:51:44Z",
+        "status": "Holiday.",
+        "date_basis": "Explicit back date.",
+        "source_files": [
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "kirsten.lystlund@bregn.no",
+      "primary_category": "suppress",
+      "classifications": {
+        "not in office": {
+          "return_date": null
+        },
+        "suppress": {
+          "reason": "Out of office with no return date and no alternate contact; no follow-up can be timed."
+        }
+      },
+      "metadata": {
+        "sender_name": "Kirsten Lystlund",
+        "received_at_utc": "2026-09-15T21:12:00Z",
+        "status": "Not at the office; no return date or alternate contact provided.",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "kjell@agdenes.com",
+      "primary_category": "not in office",
+      "classifications": {
+        "not in office": {
+          "return_date": "2026-09-21"
+        },
+        "alternate contact": {
+          "alternate_email": "regnskap@agdenes.com"
+        }
+      },
+      "metadata": {
+        "sender_name": "Kjell Anders Eidem",
+        "received_at_utc": "2026-09-15T20:44:00Z",
+        "status": "Away until 21 September.",
+        "urgent_contact": "Switchboard 72 49 14 00.",
+        "date_basis": "Year inferred from received timestamp.",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "lk@klingenbergregnskap.no",
+      "primary_category": "course",
+      "classifications": {
+        "course": {
+          "return_date": "2026-09-18"
+        }
+      },
+      "metadata": {
+        "received_at_utc": "2026-09-16T21:09:01Z",
+        "status": "On a course Monday through Thursday of the receipt week.",
+        "urgent_contact": "SMS the sender.",
+        "date_basis": "Inferred first day back from the dated reply and the stated Monday-through-Thursday course period.",
+        "source_files": [
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "marina@direkteregnskap.no",
+      "primary_category": "course",
+      "classifications": {
+        "course": {
+          "return_date": "2026-09-17"
+        }
+      },
+      "metadata": {
+        "sender_name": "Marina Jacobsen",
+        "received_at_utc": "2026-09-15T21:49:00Z",
+        "status": "Attending PowerOffice Forum in Bodø.",
+        "date_basis": "Explicit back date; year inferred from received timestamp.",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "marita@laastadplussogminus.no",
+      "primary_category": "course",
+      "classifications": {
+        "course": {
+          "return_date": "2026-09-17"
+        }
+      },
+      "metadata": {
+        "received_at_utc": "2026-09-16T21:15:20Z",
+        "status": "Internal training.",
+        "urgent_contact": "SMS the sender.",
+        "date_basis": "Explicit Thursday 17 September; year inferred from received timestamp.",
+        "source_files": [
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "natalia@graffregnskap.no",
+      "primary_category": "vacation",
+      "classifications": {
+        "vacation": {
+          "return_date": "2026-09-23"
+        }
+      },
+      "metadata": {
+        "sender_name": "Natalia Graff",
+        "received_at_utc": "2026-09-16T20:33:28Z",
+        "status": "Holiday with limited coverage.",
+        "urgent_contact": "SMS 400 64 705.",
+        "date_basis": "Explicit back date.",
+        "source_files": [
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "noah@plusnor.no",
+      "primary_category": "suppress",
+      "classifications": {
+        "alternate contact": {
+          "alternate_email": "na@plusnor.no"
+        },
+        "suppress": {
+          "reason": "No longer employed."
+        }
+      },
+      "metadata": {
+        "received_at_utc": "2026-09-16T22:49:26Z",
+        "alternate_contact_name": "Zahir Nawaz",
+        "alternate_contact_phone": "980 16 388",
+        "source_files": [
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "ok@aktivaokonomi-as.no",
+      "primary_category": "vacation",
+      "classifications": {
+        "vacation": {
+          "return_date": "2026-09-21"
+        }
+      },
+      "metadata": {
+        "sender_name": "Øyvind Kronstad",
+        "received_at_utc": "2026-09-14T17:23:00Z",
+        "status": "Holiday from 14 through 21 September 2026.",
+        "urgent_contact": "Phone 959 80 371.",
+        "date_basis": "The source gives the vacation end date, not a separate first day back.",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "ole@limbe.no",
+      "primary_category": "not in office",
+      "classifications": {
+        "not in office": {
+          "return_date": "2026-09-17"
+        }
+      },
+      "metadata": {
+        "sender_name": "Ole HH",
+        "received_at_utc": "2026-09-16T21:22:02Z",
+        "status": "Travelling.",
+        "urgent_contact": "SMS 917 48 371.",
+        "date_basis": "Explicit Thursday 17 September; year inferred from received timestamp.",
+        "source_files": [
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "per.erik.fiskevold@norgesregnskap.no",
+      "primary_category": "suppress",
+      "classifications": {
+        "alternate contact": {
+          "alternate_email": "per.erik@grepaokonomi.no"
+        },
+        "suppress": {
+          "reason": "Old email address is no longer used."
+        }
+      },
+      "metadata": {
+        "sender_name": "Per Erik Fiskevold",
+        "received_at_utc": "2026-09-16T22:07:08Z",
+        "source_files": [
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "prcarlsen@adma.no",
+      "primary_category": "vacation",
+      "classifications": {
+        "vacation": {
+          "return_date": "2026-09-21"
+        }
+      },
+      "metadata": {
+        "sender_name": "Pål Roar Carlsen",
+        "received_at_utc": "2026-09-15T20:41:00Z",
+        "status": "Holiday 14 through 18 September; email will not be read.",
+        "urgent_contact": "Office phone 33 48 43 20; fallback phone 952 06 526.",
+        "date_basis": "Explicit back date; year inferred from received timestamp.",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "sissel.igland@econ.no",
+      "primary_category": "course",
+      "classifications": {
+        "course": {
+          "return_date": "2026-09-16"
+        }
+      },
+      "metadata": {
+        "sender_name": "Sissel Igland",
+        "received_at_utc": "2026-09-15T21:58:00Z",
+        "status": "On a course through 16 September 2026; reads email sporadically.",
+        "urgent_contact": "Phone 57 73 00 60.",
+        "date_basis": "The source gives the course end date, not a separate first day back.",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "smn@hagland.com",
+      "primary_category": "not in office",
+      "classifications": {
+        "not in office": {
+          "return_date": "2026-09-21"
+        },
+        "alternate contact": {
+          "alternate_email": "finans@hagland.com"
+        }
+      },
+      "metadata": {
+        "sender_name": "Stig Morten Nygård",
+        "received_at_utc": "2026-09-16T20:36:22Z",
+        "status": "Business travel.",
+        "urgent_contact": "Office phone 52 70 12 00.",
+        "date_basis": "Explicit back date; year inferred from received timestamp.",
+        "source_files": [
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "stian@adbregnskap.no",
+      "primary_category": "suppress",
+      "classifications": {
+        "alternate contact": {
+          "alternate_email": "stian.karlsen@intelli.no"
+        },
+        "suppress": {
+          "reason": "Old email address was retired after 30 March 2026."
+        }
+      },
+      "metadata": {
+        "sender_name": "Stian Karlsen",
+        "received_at_utc": "2026-09-15T20:39:00Z",
+        "old_address_retired_after": "2026-03-30",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "tatyana.arnesen@econ.no",
+      "primary_category": "course",
+      "classifications": {
+        "course": {
+          "return_date": "2025-09-18"
+        }
+      },
+      "metadata": {
+        "sender_name": "Tatyana Arnesen",
+        "received_at_utc": "2026-09-15T21:59:00Z",
+        "status": "On a course; reads email sporadically.",
+        "date_status": "stale",
+        "date_warning": "The reply explicitly states 18 September 2025, which predates its 2026 receipt.",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "thomas@narumco.no",
+      "primary_category": "vacation",
+      "classifications": {
+        "vacation": {
+          "return_date": "2026-09-21"
+        }
+      },
+      "metadata": {
+        "sender_name": "Thomas Nilsen",
+        "received_at_utc": "2026-09-15T21:51:00Z",
+        "status": "Holiday in Italy.",
+        "urgent_contact": "SMS the sender.",
+        "date_basis": "Explicit Monday 21 September; year inferred from received timestamp.",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "trine@eager.no",
+      "primary_category": "suppress",
+      "classifications": {
+        "not in office": {
+          "return_date": null
+        },
+        "alternate contact": {
+          "alternate_email": "dag@eager.no"
+        },
+        "suppress": {
+          "reason": "On parental leave; follow-up redirected to dag@eager.no."
+        }
+      },
+      "metadata": {
+        "sender_name": "Trine Bråthen",
+        "received_at_utc": "2026-09-15T21:55:00Z",
+        "status": "On parental leave; reads email sporadically.",
+        "alternate_contact_name": "Dag Ramsberg",
+        "alternate_contact_context": "Forward the email for handling.",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "vibekee@exitum.no",
+      "primary_category": "not in office",
+      "classifications": {
+        "not in office": {
+          "return_date": "2026-09-17"
+        }
+      },
+      "metadata": {
+        "sender_name": "Vibeke Eriksen",
+        "received_at_utc": "2026-09-15T22:16:00Z",
+        "status": "Not at the office; reads email sporadically.",
+        "return_time_local": "09:00",
+        "urgent_contact": "SMS 920 588 09.",
+        "date_basis": "Explicit Thursday 17 September; year inferred from received timestamp.",
+        "source_files": [
+          "automatic-replies.md",
+          "automatic_replies.md"
+        ]
+      }
+    },
+    {
+      "email": "geir.olsen@okoballangen.no",
+      "primary_category": "suppress",
+      "classifications": {
+        "suppress": {
+          "reason": "Not interested (manual message)."
+        }
+      },
+      "metadata": {
+        "sender_name": "Geir Christian Olsen",
+        "company": "Økopartner Ballangen AS",
+        "platform": "PowerOffice",
+        "source": "manual_user_instruction"
+      }
+    },
+    {
+      "email": "nils@lareby.no",
+      "primary_category": "suppress",
+      "classifications": {
+        "suppress": {
+          "reason": "Not interested (manual message)."
+        }
+      },
+      "metadata": {
+        "sender_name": "Nils Furustad",
+        "company": "Larvik Regnskapsbyrå AS",
+        "platform": "Tripletex",
+        "source": "manual_user_instruction"
+      }
+    },
+    {
+      "email": "hei@tallverket.no",
+      "primary_category": "suppress",
+      "classifications": {
+        "suppress": {
+          "reason": "Not interested (manual message)."
+        }
+      },
+      "metadata": {
+        "company": "Tallverket AS avd. Nesodden",
+        "platform": "Tripletex",
+        "source": "manual_user_instruction"
+      }
+    }
+  ]
+}
